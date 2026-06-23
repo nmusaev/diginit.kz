@@ -1,0 +1,2 @@
+# diginit.kz
+diginit.kz
